@@ -1,5 +1,5 @@
 name: Feature request
-description: Something UniDrive should do, or do differently.
+description: Something the app should do, or do differently.
 title: "[Feature] "
 labels: ["enhancement"]
 body:
@@ -14,13 +14,13 @@ body:
     id: solution
     attributes:
       label: What would help?
-      description: What you would like UniDrive to do, if you have an idea.
+      description: What you would like the app to do, if you have an idea.
   - type: dropdown
     id: app
     attributes:
       label: Which app?
       options:
-        - UniDrive for Windows
+        - Universal Cloud Drive (Client for) Windows
     validations:
       required: true
   - type: dropdown
@@ -31,7 +31,7 @@ body:
       options:
         - Microsoft OneDrive
         - Internxt
-        - A service UniDrive does not support yet
+        - A service the app does not support yet
         - None in particular
     validations:
       required: true
