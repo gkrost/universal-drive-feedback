@@ -1,5 +1,5 @@
 name: Question
-description: Ask how UniDrive works, or how to do something with it.
+description: Ask how the app works, or how to do something with it.
 title: "[Question] "
 labels: ["question"]
 body:

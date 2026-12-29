@@ -1,19 +1,19 @@
 name: Bug report
-description: The UniDrive app did not do what it should.
+description: The app did not do what it should.
 title: "[Bug] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for taking the time. You do not need to know which part of UniDrive is at fault; finding that out is our job.
+        Thank you for taking the time. You do not need to know which part of the app is at fault; finding that out is our job.
         Please leave out passwords, sign-in tokens and recovery keys.
   - type: dropdown
     id: app
     attributes:
       label: Which app?
       options:
-        - UniDrive for Windows
+        - Universal Cloud Drive (Client for) Windows
     validations:
       required: true
   - type: dropdown
@@ -32,7 +32,7 @@ body:
     attributes:
       label: Where did you notice it?
       options:
-        - label: File Explorer. A UniDrive folder, its icons, opening or saving files.
+        - label: File Explorer. An account's folder, its icons, opening or saving files.
         - label: The tray icon and its popup.
         - label: Settings.
         - label: The first-run wizard, or signing in.
@@ -49,7 +49,7 @@ body:
     id: steps
     attributes:
       label: How can we see it happen?
-      description: Step by step, starting from where you were in UniDrive.
+      description: Step by step, starting from where you were in the app.
       placeholder: |
         1.
         2.
@@ -79,7 +79,7 @@ body:
     id: diagnostics
     attributes:
       label: Diagnostics zip (optional)
-      description: Drag the zip into this box to attach it. Settings > Diagnostics > Send feedback… creates it on your PC. UniDrive sends nothing by itself. Look through the zip before you attach it.
+      description: Drag the zip into this box to attach it. Settings > Diagnostics > Send feedback… creates it on your PC. The app sends nothing by itself. Look through the zip before you attach it.
   - type: checkboxes
     id: checks
     attributes:
